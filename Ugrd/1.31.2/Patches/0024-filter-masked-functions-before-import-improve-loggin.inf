@@ -1,0 +1,18 @@
+ID
+    0024-filter-masked-functions-before-import-improve-loggin
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-01
+TITLE
+    filter masked functions before import, improve logging
+DESCRIPTION
+    Changes src/ugrd/initramfs_dict.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    47bf766262ba1556bbb4f2026bdc009acad09e7f221633fdacb37d57a89e7b12923614442b0c930d10ebcbc969847c159af71a568e53eac90a67acfd2aa54ef6
+ORDER
+    240
+STRIPLEVEL
+    1

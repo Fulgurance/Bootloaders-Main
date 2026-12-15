@@ -1,0 +1,18 @@
+ID
+    0026-allow-_write-to-append-to-files
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-02
+TITLE
+    allow _write to append to files
+DESCRIPTION
+    Changes src/ugrd/generator_helpers.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    cae8227cf4f014aa688c59237c1515ddf921b6e02e8249ffed0b8d7ba1b78c2f0884159fbffead2b1bb9b6612c152bdb70545a16875c417c48f18a054d942c55
+ORDER
+    260
+STRIPLEVEL
+    1

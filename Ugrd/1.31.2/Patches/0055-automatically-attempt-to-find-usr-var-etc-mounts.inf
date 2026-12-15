@@ -1,0 +1,18 @@
+ID
+    0055-automatically-attempt-to-find-usr-var-etc-mounts
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-17
+TITLE
+    automatically attempt to find /usr, /var, /etc mounts
+DESCRIPTION
+    Changes src/ugrd/fs/mounts.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    a6f97c5fc72388f68f5583cb2803fc24a51972ba9e636408bc528146e33b8174eddf4009af38afc21ff54fc4c6dc19b4f732c6661082dcf735ef45a8237fd8d4
+ORDER
+    550
+STRIPLEVEL
+    1

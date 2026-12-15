@@ -1,0 +1,18 @@
+ID
+    0009-remove-mount_cmdline_root-just-use-mount_root-add-mo
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-26
+TITLE
+    remove mount_cmdline_root, just use mount_root, add mount_default_root
+DESCRIPTION
+    Changes src/ugrd/base/cmdline.py, src/ugrd/base/cmdline.toml, src/ugrd/fs/btrfs.toml and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b55e7d4728b594c75ec8a726515291bac20687d38b235bd6ce8e77f043636b2e4a587811700d4de7e3791387d2f4fc5b8c82b168f09f1a1bb43ee8e523fa4f00
+ORDER
+    90
+STRIPLEVEL
+    1

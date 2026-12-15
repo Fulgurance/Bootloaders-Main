@@ -1,0 +1,18 @@
+ID
+    0014-base-simplify-init-processing
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-02
+TITLE
+    base: simplify init processing
+DESCRIPTION
+    Changes src/ugrd/base/base.py, src/ugrd/base/base.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    256463636fcb960fe07c986e74f8b011afc965345492e13a7713637608deb88380255972b227d4f26486f3f2246cb4362a1ff8b55ae9260d52c2c5d7010b5f19
+ORDER
+    140
+STRIPLEVEL
+    1

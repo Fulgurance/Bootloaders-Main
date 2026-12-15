@@ -1,0 +1,18 @@
+ID
+    0025-enable-debug-var-after-cmdline-parsing-before-set_lo
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-01
+TITLE
+    enable debug var after cmdline parsing, before set_loglevel
+DESCRIPTION
+    Changes src/ugrd/base/debug.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b5f5d815771dace4df0f0c44e0d3a4699bd40df9c73c8ed40e2222a8d2fe686171b484c9f41434f35fd7602c666b2851093dfb1ffdf945bfe032f8d60fac774a
+ORDER
+    250
+STRIPLEVEL
+    1

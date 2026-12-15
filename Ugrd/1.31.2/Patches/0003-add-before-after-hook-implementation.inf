@@ -1,0 +1,18 @@
+ID
+    0003-add-before-after-hook-implementation
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-25
+TITLE
+    add before/after hook implementation
+DESCRIPTION
+    Changes docs/dev_manual.md, src/ugrd/base/checks.py, src/ugrd/base/checks.toml and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    3a76a5094b3630ee7ec57e1f8a158f750667a2be14e5a864c7f0e6bc5e9f84cf6de04d8d5efb97a14e223b93bd9638264c58d8418aa6c9745019fc067df59d78
+ORDER
+    30
+STRIPLEVEL
+    1

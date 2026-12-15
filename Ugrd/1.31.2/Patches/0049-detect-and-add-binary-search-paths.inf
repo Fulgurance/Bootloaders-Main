@@ -1,0 +1,18 @@
+ID
+    0049-detect-and-add-binary-search-paths
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-14
+TITLE
+    detect and add binary search paths
+DESCRIPTION
+    Changes docs/configuration.md, src/ugrd/base/core.py, src/ugrd/base/core.toml and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    5dc7580dfc9271084209fbdc6fdb850d04cf3836d6d73d03f550fee518dc642e275552f85dbabf4e3f06cf6615167086ba2dce271a99dd56ccb43230a18e8a3e
+ORDER
+    490
+STRIPLEVEL
+    1

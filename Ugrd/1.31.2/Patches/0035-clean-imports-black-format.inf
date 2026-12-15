@@ -1,0 +1,18 @@
+ID
+    0035-clean-imports-black-format
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-06
+TITLE
+    clean imports, black format
+DESCRIPTION
+    Changes src/ugrd/base/cmdline.py, src/ugrd/base/keymap.py, src/ugrd/crypto/cryptsetup.py and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    46497b3cfd14a35b326e490ead39ca358950c8ced1b352cf6fa66e80334fe03faa2dda389736d9c7e4e445631fc22f1f59f15ccd5ad9438e98ef800812869a4a
+ORDER
+    350
+STRIPLEVEL
+    1

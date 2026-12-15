@@ -1,0 +1,18 @@
+ID
+    0037-don-t-run-mount_fstab-if-a-fstab-is-not-in-the-initr
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-08
+TITLE
+    don't run mount_fstab if a fstab is not in the initramfs
+DESCRIPTION
+    Changes src/ugrd/fs/mounts.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e12e6ff6084c8b33b5524ff26835aefacad0e47e6b1d00da7cd279e8bbd513e8da57df3a62267ccbb6f0fb3f110b0068b849840f4374c8f29c24e9cd62b60832
+ORDER
+    370
+STRIPLEVEL
+    1

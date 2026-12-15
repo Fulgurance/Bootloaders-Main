@@ -1,0 +1,18 @@
+ID
+    0020-add-a-compat-module
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-01
+TITLE
+    add a compat module
+DESCRIPTION
+    Changes src/ugrd/base/compat.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    a95481260ff9d2ab077a566c8ecf2046454d43d6b74475fc2d7b738845ec34e632b5b28d42e0a27e69011ecaabe6b0494d48ffc694d744b0f68d79c8505de8d1
+ORDER
+    200
+STRIPLEVEL
+    1

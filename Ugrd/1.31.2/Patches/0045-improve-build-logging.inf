@@ -1,0 +1,18 @@
+ID
+    0045-improve-build-logging
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-09
+TITLE
+    improve build logging
+DESCRIPTION
+    Changes src/ugrd/base/core.py, src/ugrd/generator_helpers.py, src/ugrd/initramfs_generator.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    8c7065950b9820d3201884f4799a5d5dd1798cffe589cb48009523914c19397d341d80ce60e74ca9b9540037c54b6981b3a93841f8bc717b84954d2bac1f0432
+ORDER
+    450
+STRIPLEVEL
+    1

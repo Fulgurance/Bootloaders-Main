@@ -1,0 +1,18 @@
+ID
+    0056-use-b-instead-of-s-for-log-lines-to-render-format-sp
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-17
+TITLE
+    use %b instead of %s for log lines, to render format specifiers
+DESCRIPTION
+    Changes src/ugrd/base/base.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    0285b48a04372b3da1e89e19de98194a81a1bdb2e02690101a2afb8383c515c911d7264afd37447f2ab216dd9c0923d0f1c4a41d096281d12ef56eed29cf4830
+ORDER
+    560
+STRIPLEVEL
+    1

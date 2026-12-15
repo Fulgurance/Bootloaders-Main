@@ -1,0 +1,18 @@
+ID
+    0051-allow-autodetect_mount-to-be-used-for-late_mounts
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-17
+TITLE
+    allow autodetect_mount to be used for late_mounts
+DESCRIPTION
+    Changes src/ugrd/fs/mounts.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    a20ac502d504baaee1157e59a704b5c91a641d29ac47f79a37708bbcdb81a466a88b165cd1f258be788675e291876292cfa7a58ff8d39f104e5825bcffc291bd
+ORDER
+    510
+STRIPLEVEL
+    1

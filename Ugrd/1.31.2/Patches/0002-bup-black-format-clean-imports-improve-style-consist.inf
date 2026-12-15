@@ -1,0 +1,18 @@
+ID
+    0002-bup-black-format-clean-imports-improve-style-consist
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-25
+TITLE
+    bup, black format, clean imports, improve style consistency
+DESCRIPTION
+    Changes CONTRIBUTING.md, pyproject.toml, src/ugrd/base/base.py and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    c2919733a274beb179046ee5a7959467be4192b6f395a3bfcea192d10e65b3a9915c9f4d7d20731d9ff54d42f5a5792b7a779f590946a76c3b0877dd6d84db8f
+ORDER
+    20
+STRIPLEVEL
+    1

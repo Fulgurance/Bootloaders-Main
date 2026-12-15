@@ -1,0 +1,18 @@
+ID
+    0038-improve-failed-command-error-logging
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-08
+TITLE
+    improve failed command error logging
+DESCRIPTION
+    Changes src/ugrd/generator_helpers.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    d311ec7966a162de14a3b14c701441ffd618f8ce4df97463a9c83e33f6520e26e0454e58a0775c71f23173287b518fecfc34fc4603ba1eee76bbbd0c12577059
+ORDER
+    380
+STRIPLEVEL
+    1

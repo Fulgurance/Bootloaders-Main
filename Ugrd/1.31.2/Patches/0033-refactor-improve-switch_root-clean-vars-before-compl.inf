@@ -1,0 +1,18 @@
+ID
+    0033-refactor-improve-switch_root-clean-vars-before-compl
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-02
+TITLE
+    refactor/improve switch_root, clean vars before completion
+DESCRIPTION
+    Changes src/ugrd/base/base.py, src/ugrd/base/base.toml, src/ugrd/crypto/gpg.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    80b38900e4287fae1c076e1b229affca8ed7f16d0d8bd69022642f704173f74af2459909ca114be7290bee5cebe4eb71178e4df736219c1b8cc20088228246ed
+ORDER
+    330
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0019-don-t-add-a-console-node-by-default
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-01
+TITLE
+    don't add a console node by default
+DESCRIPTION
+    Changes src/ugrd/base/core.py, src/ugrd/base/core.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    2ba2568094927dde24dc1a5aebfccc8e8c0cedb9331f71a5ad0b48e0688f15fc3c722b882f27140cb088fa474e64d651245704449cdadb04c5e0763b63696c0a
+ORDER
+    190
+STRIPLEVEL
+    1

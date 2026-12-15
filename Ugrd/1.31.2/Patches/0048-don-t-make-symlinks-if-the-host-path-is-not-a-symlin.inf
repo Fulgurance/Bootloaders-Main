@@ -1,0 +1,18 @@
+ID
+    0048-don-t-make-symlinks-if-the-host-path-is-not-a-symlin
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-14
+TITLE
+    don't make symlinks if the host path is not a symlink
+DESCRIPTION
+    Changes src/ugrd/base/core.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    aaa64cdaa7b4374c13bac4a737bb7c9d9263176431f3c601c0318dcc9d481dae91cbbe52abc3895ec81b50d80761d8b51c8e21e65b0470389631a2d9fa21cfc6
+ORDER
+    480
+STRIPLEVEL
+    1

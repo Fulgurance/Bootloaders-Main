@@ -1,0 +1,18 @@
+ID
+    0005-squash-init_late-init_cleanup-ensure-init_final-item
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-25
+TITLE
+    squash init_late/init_cleanup, ensure init_final items run before switch_root
+DESCRIPTION
+    Changes docs/dev_manual.md, src/ugrd/base/base.py, src/ugrd/base/base.toml and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    618eed5e950042e83809cbed353cf7fdc9b0ef24e312126d612fda203c425bf6f8357339b733fc8ea832d7d5e10df2528e9250c88de442e02569dde86c5e3356
+ORDER
+    50
+STRIPLEVEL
+    1

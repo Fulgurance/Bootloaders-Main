@@ -1,0 +1,18 @@
+ID
+    0044-add-option-to-randomize-the-build-dir-name
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-09
+TITLE
+    add option to randomize the build dir name
+DESCRIPTION
+    Changes docs/configuration.md, src/ugrd/base/core.toml, src/ugrd/generator_helpers.py and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b549c967b85f6dee57c80b86794ffe5cf73b33952b942ff8500155cc333e3314df069ac027a8e7a3338699288b9789feece398d14613d08cc9a3eb35d95a9b7a
+ORDER
+    440
+STRIPLEVEL
+    1

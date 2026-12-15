@@ -1,0 +1,18 @@
+ID
+    0058-reattempt-livecd-mounts-on-failure
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-17
+TITLE
+    reattempt livecd mounts on failure
+DESCRIPTION
+    Changes src/ugrd/fs/livecd.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    7c43157515e3ca1d78a2e16da0677e9816a4a0f079c59a54e9a4761cc472bbad2602909dec862e68418fb972753f9b541c7f6f4e83ddf264962cb26cce7b370c
+ORDER
+    580
+STRIPLEVEL
+    1

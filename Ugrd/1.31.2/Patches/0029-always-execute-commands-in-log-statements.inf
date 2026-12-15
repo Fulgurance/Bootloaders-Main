@@ -1,0 +1,18 @@
+ID
+    0029-always-execute-commands-in-log-statements
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-01
+TITLE
+    always execute commands in log statements
+DESCRIPTION
+    Changes src/ugrd/base/base.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    699153dbaad7c94743b1878ee399e088bb40a22957d6165a6fbe8da604d64e601490baa2bbe686769cc3d70fec171a138fc01960bd61b22c2d8ead97f8a863e8
+ORDER
+    290
+STRIPLEVEL
+    1

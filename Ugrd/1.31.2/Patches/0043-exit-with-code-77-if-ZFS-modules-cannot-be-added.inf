@@ -1,0 +1,18 @@
+ID
+    0043-exit-with-code-77-if-ZFS-modules-cannot-be-added
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-06
+TITLE
+    exit with code 77 if ZFS modules cannot be added
+DESCRIPTION
+    Changes hooks/installkernel/52-ugrd.install, hooks/kernel-install/52-ugrd.install, src/ugrd/kmod/kmod.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    0de0a9a90e369b9a0dfd8b442e73e51ac5faa2bccfbdafef92e37df0a9517f4b0b809f9c6ac87f9dc306622ef078166429ff55627f397d886deae9bba5599e43
+ORDER
+    430
+STRIPLEVEL
+    1

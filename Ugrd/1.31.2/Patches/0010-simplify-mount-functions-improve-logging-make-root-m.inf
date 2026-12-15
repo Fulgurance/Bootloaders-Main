@@ -1,0 +1,18 @@
+ID
+    0010-simplify-mount-functions-improve-logging-make-root-m
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-26
+TITLE
+    simplify mount functions, improve logging, make root mount try until user input
+DESCRIPTION
+    Changes src/ugrd/fs/mounts.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    9a34fa76d01843aa0ff17da813639915b3e4f4fec3caa869b68f47913ae4729bc3dba44aece1991224d87b0dd5c6122764eca178c8e87a7e6dbfd3617bce2f22
+ORDER
+    100
+STRIPLEVEL
+    1

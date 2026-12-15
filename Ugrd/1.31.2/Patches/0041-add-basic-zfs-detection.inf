@@ -1,0 +1,18 @@
+ID
+    0041-add-basic-zfs-detection
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2024-11-10
+TITLE
+    add basic zfs detection
+DESCRIPTION
+    Changes src/ugrd/fs/mounts.py, src/ugrd/fs/mounts.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    4df6840da99932805e2cf3ee7876ea1f23f826349f07c71aaa6e8c41bbfb78c4591e11bc307f58de09b2468c2b3bc8cd43c51e755da0a0e3285e82449c7a0af6
+ORDER
+    410
+STRIPLEVEL
+    1

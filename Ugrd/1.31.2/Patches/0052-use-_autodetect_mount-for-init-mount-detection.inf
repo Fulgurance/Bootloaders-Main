@@ -1,0 +1,18 @@
+ID
+    0052-use-_autodetect_mount-for-init-mount-detection
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-17
+TITLE
+    use _autodetect_mount for init mount detection
+DESCRIPTION
+    Changes src/ugrd/fs/mounts.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    f72b0745459908cfc8818eec92ca42b81014585750764891d1a52effdf20a9a9b3863095008109adb5a1bce4a42589474198aa7231c75ed364471567b921853f
+ORDER
+    520
+STRIPLEVEL
+    1

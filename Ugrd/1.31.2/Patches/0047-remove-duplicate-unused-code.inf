@@ -1,0 +1,18 @@
+ID
+    0047-remove-duplicate-unused-code
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-14
+TITLE
+    remove duplicate/unused code
+DESCRIPTION
+    Changes src/ugrd/base/base.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    ad96f677cab923690c9772fd741ec1f2b55de5e074ee3352ceabd950a9737219686c9847ab38b7207166d6086182b850be86c4bdcda8e90548660ddf7dc0fb03
+ORDER
+    470
+STRIPLEVEL
+    1

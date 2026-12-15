@@ -1,0 +1,18 @@
+ID
+    0011-Improve-LVM-order-autodetection-handling-logging-use
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-25
+TITLE
+    Improve LVM order autodetection handling, logging, use import_order
+DESCRIPTION
+    Changes src/ugrd/fs/lvm.py, src/ugrd/fs/lvm.toml, src/ugrd/fs/mounts.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    8a2b736dd6a6d3b3481a5e3d233a04d50a77bf3dc941e43dd6f0038dff268dd67d02efebada2002d19f26751e6e6c8522ad634582fa35400d18ff4afa038835b
+ORDER
+    110
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0006-improve-code-formatting-comments-logging
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-30
+TITLE
+    improve code formatting, comments, logging
+DESCRIPTION
+    Changes src/ugrd/initramfs_generator.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    26878d9320374bb9c7252295f0d7019370b25071e656df0f0f66d66fbc3357a37c21f634965f2ea1da05800b2c44563eff3c7672a899431f1398226f91b7265a
+ORDER
+    60
+STRIPLEVEL
+    1

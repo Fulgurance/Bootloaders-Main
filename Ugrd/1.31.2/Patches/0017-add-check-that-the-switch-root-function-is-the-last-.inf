@@ -1,0 +1,18 @@
+ID
+    0017-add-check-that-the-switch-root-function-is-the-last-
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-27
+TITLE
+    add check that the switch root function is the last in init_final
+DESCRIPTION
+    Changes src/ugrd/base/base.py, src/ugrd/base/base.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    22ce8ef3e6e25522e52bed970c3fe2c04f64e9ffd480c65f5369fdad3e2213c0dabbf0a008422ca8ef8379ae74a42b4c6aef8c7b6896947091ece9b143b3c71a
+ORDER
+    170
+STRIPLEVEL
+    1

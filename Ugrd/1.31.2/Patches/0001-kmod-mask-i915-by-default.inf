@@ -1,0 +1,18 @@
+ID
+    0001-kmod-mask-i915-by-default
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-04
+TITLE
+    kmod: mask i915 by default
+DESCRIPTION
+    Changes src/ugrd/kmod/novideo.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    8e3377631a32e9dd644a731306d66248354e4230832cbc586024b0fc29078533e11ab4e88e4b785796bf9ff6b8a20f7014311d8210eeab84e6724e169f00dc8c
+ORDER
+    10
+STRIPLEVEL
+    1

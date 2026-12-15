@@ -1,0 +1,18 @@
+ID
+    0050-improve-livecd-module-to-take-dynamic-labels-squashf
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-15
+TITLE
+    improve livecd module to take dynamic labels/squashfs targets
+DESCRIPTION
+    Changes src/ugrd/fs/livecd.py, src/ugrd/fs/livecd.toml, src/ugrd/fs/overlayfs.toml and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e9a1ead4bae2ffbeb758b0aa51d45190f21e8f2099fb9c78738a02aed4706fe44a80d617007ed7b3ddf3bc4511595082ebb06cc79c9e8a6ac98ca45ed5faee01
+ORDER
+    500
+STRIPLEVEL
+    1

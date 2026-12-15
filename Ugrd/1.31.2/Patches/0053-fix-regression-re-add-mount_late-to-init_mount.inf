@@ -1,0 +1,18 @@
+ID
+    0053-fix-regression-re-add-mount_late-to-init_mount
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-17
+TITLE
+    fix regression, re-add mount_late to init_mount
+DESCRIPTION
+    Changes src/ugrd/fs/mounts.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    f1875c817bd2f06caaa21603c2b31c4a8a31d2c2b5d4485748e6960b0edb09194f86d5667d1ac3dc0a7ac5ee8e659aad63cea911c440d07140a048643e695bd5
+ORDER
+    530
+STRIPLEVEL
+    1

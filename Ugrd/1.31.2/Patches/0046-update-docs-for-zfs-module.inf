@@ -1,0 +1,18 @@
+ID
+    0046-update-docs-for-zfs-module
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-06
+TITLE
+    update docs for zfs module
+DESCRIPTION
+    Changes docs/configuration.md, readme.md.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    075345b4f565bedf49eea36463ef3380f6abaf806464054b95f462a4c0d0d6edfa3799ead7c5f02b292f6f7d8ea97708e0e8640a8100ee7fab76ac65c0a825c0
+ORDER
+    460
+STRIPLEVEL
+    1

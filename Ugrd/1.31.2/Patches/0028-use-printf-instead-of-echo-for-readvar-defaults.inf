@@ -1,0 +1,18 @@
+ID
+    0028-use-printf-instead-of-echo-for-readvar-defaults
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-01
+TITLE
+    use printf instead of echo for readvar defaults
+DESCRIPTION
+    Changes src/ugrd/base/base.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    1a9bcdc9dd5b9756b2488e7327076d7937f2a8b41cc75afa13b4341bdb345afe46ff4fa9364c84593905bffe59684971c6dcd519c4c50faf0a46e8cffabd3412
+ORDER
+    280
+STRIPLEVEL
+    1

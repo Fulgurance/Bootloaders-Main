@@ -1,0 +1,18 @@
+ID
+    0021-add-ln-to-the-debug-module
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-31
+TITLE
+    add ln to the debug module
+DESCRIPTION
+    Changes src/ugrd/base/debug.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    156126e55da787388ac35a5f6a1cead7a73195fa94cb11ab3858c47e4d7731dd88a28972e2359103eedc2c283e1600fe1c7aa4cba82a5a7e4a8d327c80c3590e
+ORDER
+    210
+STRIPLEVEL
+    1

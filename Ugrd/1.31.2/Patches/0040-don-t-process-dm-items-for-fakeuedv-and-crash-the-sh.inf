@@ -1,0 +1,18 @@
+ID
+    0040-don-t-process-dm-items-for-fakeuedv-and-crash-the-sh
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-09
+TITLE
+    don't process dm items for fakeuedv and crash the shell when nonexistent
+DESCRIPTION
+    Changes src/ugrd/fs/fakeudev.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    bd388bf19096b57c1d7d6ff5f2882f9f18d8d06bf1b1ba9f06399f989232c4ffddfb2d13e1e88bb1ca15c0819d2fb71ac008c978eba9c1e40343bd103be406ee
+ORDER
+    400
+STRIPLEVEL
+    1

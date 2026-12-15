@@ -1,0 +1,18 @@
+ID
+    0007-move-check_mounts-to-the-checks-runlevel
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-25
+TITLE
+    move check_mounts to the checks runlevel
+DESCRIPTION
+    Changes src/ugrd/fs/mounts.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    ec1e2f8de25f29637c1e4fb5985188fc2eca3c2457037989713cf43a0bc51ec9dae6f0e9f29fa389cfc9e56f374b93835d1617b1f1706e61764f82225863600f
+ORDER
+    70
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0022-add-basic-net-module
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-01
+TITLE
+    add basic net module
+DESCRIPTION
+    Changes src/ugrd/net/dhcpcd.py, src/ugrd/net/dhcpcd.toml, src/ugrd/net/net.py and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    7d5962ae2f4c0ebbdea122c4a51229e84e2ad91f81baef4645d78b15b4710b3dc3bbf58fd772fb9d825e055af1c66a0b9b522db11bbf7b37f3161cec88cb810d
+ORDER
+    220
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0054-remove-unused-late_fstab
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-17
+TITLE
+    remove unused late_fstab
+DESCRIPTION
+    Changes src/ugrd/fs/mounts.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    d3ccb47be39cadeef72af86bdb4617e7f626034bc116e4f578928d398e7164dd40ee980354ab9a78d9e39b2498e568fcf2b308d354b15154f57217192b393b40
+ORDER
+    540
+STRIPLEVEL
+    1

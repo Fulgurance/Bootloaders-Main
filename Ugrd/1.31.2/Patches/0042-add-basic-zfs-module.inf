@@ -1,0 +1,18 @@
+ID
+    0042-add-basic-zfs-module
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2024-11-10
+TITLE
+    add basic zfs module
+DESCRIPTION
+    Changes src/ugrd/fs/mounts.py, src/ugrd/fs/zfs.py, src/ugrd/fs/zfs.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    2b013854100b8b867b5b42f56cdd7ac75a0de2ed106d2d147da1b667fceb1cb0c3726c2a65838c21661f757d9b0e3b8c53a0eb4db3d48cd37dd2a152384be206
+ORDER
+    420
+STRIPLEVEL
+    1

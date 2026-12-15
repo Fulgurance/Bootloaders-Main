@@ -1,0 +1,18 @@
+ID
+    0016-refactor-do_switch_root-to-better-handle-no-set-init
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-01
+TITLE
+    refactor do_switch_root to better handle no set init
+DESCRIPTION
+    Changes src/ugrd/base/base.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    2ba3c74c5877a087180da38a76e5e3faad4f907ef0145c9c510555947ce3b1498f43f3554128d84545764c691d580b32824dcb6ad0c7eacfd9784f0eec83ace6
+ORDER
+    160
+STRIPLEVEL
+    1

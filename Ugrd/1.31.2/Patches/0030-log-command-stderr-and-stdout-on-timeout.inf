@@ -1,0 +1,18 @@
+ID
+    0030-log-command-stderr-and-stdout-on-timeout
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-02
+TITLE
+    log command stderr and stdout on timeout
+DESCRIPTION
+    Changes src/ugrd/generator_helpers.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    972afb723163a4ed6608767f4a0c60b777a9887e2333ac14806bc7699fca76a7e8c2eae51335cd95dc3b9d831ba15eda59f32d111003fef2cb157ed777fa4b85
+ORDER
+    300
+STRIPLEVEL
+    1

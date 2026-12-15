@@ -1,0 +1,18 @@
+ID
+    0018-add-option-to-add-libaries-by-name
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-31
+TITLE
+    add option to add libaries by name
+DESCRIPTION
+    Changes docs/configuration.md, src/ugrd/base/core.py, src/ugrd/base/core.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b4de7533b73cd2f8b893626f2c30e543042ccc27556dccd67c2afa6ba0b0a5160aabd6221ed08087e74530ac72e1e04920fe067bcd951f891623f9a8fdbaf758
+ORDER
+    180
+STRIPLEVEL
+    1

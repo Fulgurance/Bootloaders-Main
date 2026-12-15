@@ -1,0 +1,18 @@
+ID
+    0057-fix-accidental-capitalization
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-17
+TITLE
+    fix accidental capitalization
+DESCRIPTION
+    Changes src/ugrd/base/base.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    1e1a2fc9a4d02602afde22012e767eeab87de599bfa521068959f6ed4ac4685a4c9b30ac66457fc985c197ffb0add0b59f49bd26ad83b8982d9b80ddc50256d8
+ORDER
+    570
+STRIPLEVEL
+    1

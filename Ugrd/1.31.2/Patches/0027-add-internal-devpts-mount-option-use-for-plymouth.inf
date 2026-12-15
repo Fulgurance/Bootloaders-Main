@@ -1,0 +1,18 @@
+ID
+    0027-add-internal-devpts-mount-option-use-for-plymouth
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-02
+TITLE
+    add internal devpts mount option, use for plymouth
+DESCRIPTION
+    Changes src/ugrd/base/plymouth.toml, src/ugrd/fs/mounts.py, src/ugrd/fs/mounts.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    1c9a3daf8740eac7451b65beb9973b0b7d43c5370280a00ce3afb3536b17122dcea761aacbb3a81606ab9869467352291f838308140c33170eaf2fed581ab9a4
+ORDER
+    270
+STRIPLEVEL
+    1

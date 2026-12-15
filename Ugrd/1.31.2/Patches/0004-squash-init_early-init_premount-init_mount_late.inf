@@ -1,0 +1,18 @@
+ID
+    0004-squash-init_early-init_premount-init_mount_late
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-03
+TITLE
+    squash init_early, init_premount, init_mount_late
+DESCRIPTION
+    Changes docs/dev_manual.md, src/ugrd/base/base.toml, src/ugrd/base/cmdline.toml and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    4e46ba624bc4aacafba713cd58e71d23663a009bd7b74bdf59b40e1ce33403a8faa091bec6f951133ebfe188860ecadf8a788495960c4ded358da53530746bf6
+ORDER
+    40
+STRIPLEVEL
+    1

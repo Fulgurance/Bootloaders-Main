@@ -1,0 +1,18 @@
+ID
+    0013-auto-enable-fakedeuv-if-systemd-is-in-the-init-targe
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-27
+TITLE
+    auto-enable fakedeuv if systemd is in the init target
+DESCRIPTION
+    Changes src/ugrd/base/base.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    9939cfb1321d00429022112982bdf777abef062ecd11078e7ef205243eeb055162c6b2dd335ddda35870e7fd52e37857d8e959ab16f856f435dbb099584cc640
+ORDER
+    130
+STRIPLEVEL
+    1

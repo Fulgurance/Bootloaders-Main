@@ -1,0 +1,18 @@
+ID
+    0034-add-provides-needs-system
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-03
+TITLE
+    add provides/needs system
+DESCRIPTION
+    Changes docs/dev_manual.md, src/ugrd/fs/mounts.toml, src/ugrd/initramfs_dict.py and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    cf169b39d8f3bdc1031a3ce4134dbc3963adbf4d26d769a4705533ce73b532537bd711c3d27374def9d3a937e52e2b3f18bd192ccac68970e0f2124290dc88eb
+ORDER
+    340
+STRIPLEVEL
+    1

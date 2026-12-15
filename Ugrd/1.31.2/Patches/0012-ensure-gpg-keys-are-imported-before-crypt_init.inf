@@ -1,0 +1,18 @@
+ID
+    0012-ensure-gpg-keys-are-imported-before-crypt_init
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-27
+TITLE
+    ensure gpg keys are imported before crypt_init
+DESCRIPTION
+    Changes src/ugrd/crypto/smartcard.toml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    8e4c09c60d6a714adcf298c6c55bd108d51f368866bd560ca6c47b105248194d9d0c00352af3ba5470efb0f80a4356aaa29f0a2ecd1dc9d85c984ced60e90442
+ORDER
+    120
+STRIPLEVEL
+    1

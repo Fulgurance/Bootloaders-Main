@@ -1,0 +1,18 @@
+ID
+    0008-make-device-resolution-more-consistent-improve-bcach
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-26
+TITLE
+    make device resolution more consistent, improve bcachefs handling
+DESCRIPTION
+    Changes src/ugrd/fs/mounts.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    6aab10524a8255a4293b6d117e9d23f04aa16797f5900b6ba81f467b4ee04234e0de6d8723e319b9c224396049a4ff48d1b0de789add657929094f7583a7d975
+ORDER
+    80
+STRIPLEVEL
+    1

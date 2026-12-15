@@ -1,0 +1,18 @@
+ID
+    0023-define-the-custom-init-file-in-the-core-allow-redefi
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-01
+TITLE
+    define the custom init file in the core, allow redefinition
+DESCRIPTION
+    Changes src/ugrd/base/console.toml, src/ugrd/base/core.toml, src/ugrd/initramfs_dict.py and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e84be5a3f4cb0d38942c7f21fe459c0d7b764d042a0f56097cfcf8b2b6f1ddc6c52955d11b98c62056fa66a3ec27f8b3b7d1af6a205c86114691ed0416c7dfd3
+ORDER
+    230
+STRIPLEVEL
+    1

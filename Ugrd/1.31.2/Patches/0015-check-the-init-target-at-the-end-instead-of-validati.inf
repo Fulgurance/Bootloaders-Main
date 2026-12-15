@@ -1,0 +1,18 @@
+ID
+    0015-check-the-init-target-at-the-end-instead-of-validati
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-01-27
+TITLE
+    check the init target at the end instead of validating when set
+DESCRIPTION
+    Changes src/ugrd/base/base.py, src/ugrd/base/base.toml, src/ugrd/fs/mounts.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    18b106b79db6f6a4bee9616df64e35e8c403127b286b8124e841748914223097f339ad665298a1a2dc969adbf12c067145619cd8d77d24fbdf5f0d8b865c6d1d
+ORDER
+    150
+STRIPLEVEL
+    1

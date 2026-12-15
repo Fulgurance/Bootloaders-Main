@@ -1,0 +1,18 @@
+ID
+    0032-use-exported-version-instead-of-hardcoding-with-a-fs
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-02
+TITLE
+    use exported version instead of hardcoding with a fstring
+DESCRIPTION
+    Changes src/ugrd/base/base.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    64bdb75082d1b7c357e3cd4b2944b3888bcb0ef75fa54c8b919770cb495033b48d639158c522d01022722dcf1bf35e3028859ab375485b2672e4bd725df776d7
+ORDER
+    320
+STRIPLEVEL
+    1

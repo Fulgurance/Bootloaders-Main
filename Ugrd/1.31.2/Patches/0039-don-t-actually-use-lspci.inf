@@ -1,0 +1,18 @@
+ID
+    0039-don-t-actually-use-lspci
+AUTHOR
+    Zen <z@pyl.onl>
+DATE
+    2025-02-09
+TITLE
+    don't actually use lspci
+DESCRIPTION
+    Changes src/ugrd/kmod/kmod.py.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    ddcd1b934901e87c181e2033dd71f7197fe12df7018c18951c9bd1dd55b70b52d5645a4f237bd99e158674c293b0e600ee3f145a29917976703da7bae898d1f1
+ORDER
+    390
+STRIPLEVEL
+    1
