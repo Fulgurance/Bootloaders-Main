@@ -23,7 +23,6 @@ OPTIONS
 
     name: Efibootmgr
     description: Enable Efibootmgr support
-    active: false
     dependencies:
         @Bootloaders-Main:Efibootmgr>=17.0.0
     kernelDependencies:
@@ -37,11 +36,10 @@ OPTIONS
 
     name: Lvm2
     description: Enable Lvm2 support
-    active: false
     dependencies:
         @FileSystems-Main:Lvm2>=2.3.13
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
