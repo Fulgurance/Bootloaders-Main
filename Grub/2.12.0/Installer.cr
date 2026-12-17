@@ -31,7 +31,6 @@ class Target < ISM::Software
     end
 
     def install
-        #Avoid unusable grub
         super(stripFiles: false)
     end
 
