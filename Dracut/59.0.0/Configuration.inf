@@ -2,6 +2,10 @@ FILES
     path: /etc/dracut.conf
     description: Initial RAM filesystem
     format: assignment
+    separator: =
+    comments:
+        #
+    quotation: double
     entries:
         keyword: hostonly
         description: Build an image for this host only
@@ -138,86 +142,114 @@ FILES
 
         keyword: add_dracutmodules
         description: Add dracutmodules (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: force_add_dracutmodules
         description: Force add dracutmodules (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: omit_dracutmodules
         description: Omit dracutmodules (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: dracutmodules
         description: Dracutmodules (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: add_drivers
         description: Add drivers (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: force_drivers
         description: Force drivers (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: omit_drivers
         description: Omit drivers (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: drivers
         description: Drivers (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: filesystems
         description: Filesystems (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: install_items
         description: Install items (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: install_optional_items
         description: Install optional items (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: hostonly_nics
         description: Hostonly nics (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: add_fstab
         description: Add fstab (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: add_device
         description: Add device (space-separated list)
-        type: string
-        append: true
+        type: list
+        operator: +=
+        separator: space
+        padding: true
         multiple: true
 
         keyword: hostonly_mode
