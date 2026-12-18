@@ -15,3 +15,242 @@ FILES
         type: boolean
         enabledValue: yes
         disabledValue: no
+
+        keyword: do_strip
+        description: Do strip
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: aggressive_strip
+        description: Aggressive strip
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: do_hardlink
+        description: Do hardlink
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: hostonly_cmdline
+        description: Hostonly cmdline
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: use_fstab
+        description: Use fstab
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: mdadmconf
+        description: Mdadmconf
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: lvmconf
+        description: Lvmconf
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: nofscks
+        description: Nofscks
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: ro_mnt
+        description: Ro mnt
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: kernel_only
+        description: Kernel only
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: no_kernel
+        description: No kernel
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: acpi_override
+        description: Acpi override
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: show_modules
+        description: Show modules
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: i18n_install_all
+        description: I18n install all
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: reproducible
+        description: Reproducible
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: noimageifnotneeded
+        description: Noimageifnotneeded
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: uefi
+        description: Uefi
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: machine_id
+        description: Machine id
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: enhanced_cpio
+        description: Enhanced cpio
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: parallel
+        description: Parallel
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: add_dracutmodules
+        description: Add dracutmodules (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: force_add_dracutmodules
+        description: Force add dracutmodules (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: omit_dracutmodules
+        description: Omit dracutmodules (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: dracutmodules
+        description: Dracutmodules (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: add_drivers
+        description: Add drivers (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: force_drivers
+        description: Force drivers (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: omit_drivers
+        description: Omit drivers (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: drivers
+        description: Drivers (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: filesystems
+        description: Filesystems (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: install_items
+        description: Install items (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: install_optional_items
+        description: Install optional items (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: hostonly_nics
+        description: Hostonly nics (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: add_fstab
+        description: Add fstab (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: add_device
+        description: Add device (space-separated list)
+        type: string
+        append: true
+        multiple: true
+
+        keyword: hostonly_mode
+        description: Control host-specific hardware detection
+        type: enumeration
+        values:
+            sloppy
+            strict
+
+        keyword: compress
+        description: Compression method for the image
+        type: string
+
+        keyword: drivers_dir
+        description: Kernel module directory
+        type: directory
+
+        keyword: logfile
+        description: Log file for image generation
+        type: path
+
+        keyword: kernel_cmdline
+        description: Kernel arguments embedded in the image
+        type: string
+
+        keyword: uefi_stub
+        description: UEFI stub executable
+        type: path
+
+        keyword: uefi_splash_image
+        description: Boot splash image
+        type: path
+
+        keyword: kernel_image
+        description: Kernel image for unified boot
+        type: path
