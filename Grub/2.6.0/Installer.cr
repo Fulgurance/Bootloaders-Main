@@ -21,13 +21,13 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/bash-completion/completions")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/bash-completion/completions")
 
-        moveFile(   "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/bash_completion.d/grub",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/bash-completion/completions/grub")
+        moveFile(   "#{builtSoftwareDirectoryPath}#{rootPath}etc/bash_completion.d/grub",
+                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/bash-completion/completions/grub")
     end
 
 end

@@ -19,16 +19,16 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
-        deleteDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}no")
+        deleteDirectory("#{builtSoftwareDirectoryPath}#{rootPath}no")
 
         dracutconfData = <<-CODE
         hostonly="yes"
         install_items+=" /lib/elogind/elogind-uaccess-command /usr/lib/libgcc_s.so.1 "
         CODE
-        fileWriteData("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/etc/dracut.conf",dracutconfData)
+        fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}/etc/dracut.conf",dracutconfData)
     end
 
 end
