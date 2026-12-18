@@ -1,0 +1,17 @@
+FILES
+    path: /etc/dracut.conf
+    description: Initial RAM filesystem
+    format: assignment
+    entries:
+        keyword: hostonly
+        description: Build an image for this host only
+        type: boolean
+        default: yes
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: early_microcode
+        description: Include early CPU microcode
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
