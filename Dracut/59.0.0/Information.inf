@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://github.com/dracutdevs/dracut
 DEPENDENCIES
-        @Archivers-Main:Cpio>=2.14.0
+    @Archivers-Main:Cpio>=2.14.0
