@@ -12,34 +12,25 @@ WEBSITE
     https://www.gnu.org/software/grub/
 DEPENDENCIES
         @SystemBase-Main:SystemBase>=0.2.0
-KERNELDEPENDENCIES
 OPTIONS
     name: Unifont
     description: Enable Unifont support
     active: true
     dependencies:
         @Fonts-Main:Unifont>=13.0.6
-    kernelDependencies:
 
     name: Efibootmgr
     description: Enable Efibootmgr support
     dependencies:
         @Bootloaders-Main:Efibootmgr>=17.0.0
-    kernelDependencies:
 
     name: FreeType
     description: Enable FreeType support
     active: true
     dependencies:
         @GraphicsLibraries-Main:FreeType>=2.11.0
-    kernelDependencies:
 
     name: Lvm2
     description: Enable Lvm2 support
     dependencies:
         @FileSystems-Main:Lvm2>=2.3.13
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
