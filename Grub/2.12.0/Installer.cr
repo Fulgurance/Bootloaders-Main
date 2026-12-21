@@ -30,8 +30,4 @@ class Target < ISM::Software
                     "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/bash-completion/completions/grub")
     end
 
-    def install
-        super(stripFiles: false)
-    end
-
 end
