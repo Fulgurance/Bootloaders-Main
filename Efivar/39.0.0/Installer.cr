@@ -3,15 +3,15 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource( arguments: "ERRORS=",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments: "ERRORS=",
+                    path:       buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end

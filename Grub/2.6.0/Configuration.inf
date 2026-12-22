@@ -1,0 +1,29 @@
+FILES
+    path: /etc/default/grub
+    description: GRUB menu defaults used to generate /boot/grub/grub.cfg
+    format: assignment
+    separator: =
+    comments:
+        #
+    quotation: double
+    entries:
+        keyword: GRUB_DEFAULT
+        description: Select the default menu entry
+        type: string
+
+        keyword: GRUB_TIMEOUT
+        description: Seconds to wait before booting the default entry
+        type: integer
+        minimum: -1
+
+        keyword: GRUB_DISTRIBUTOR
+        description: Distribution name shown on the menu
+        type: string
+
+        keyword: GRUB_CMDLINE_LINUX
+        description: Kernel arguments for every Linux menu entry
+        type: string
+
+        keyword: GRUB_CMDLINE_LINUX_DEFAULT
+        description: Extra kernel arguments for normal menu entries
+        type: string

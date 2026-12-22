@@ -3,15 +3,15 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource( arguments:  "EFIDIR=\"#{systemName}\" EFI_LOADER=grubx64.efi",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "EFIDIR=\"#{systemName}\" EFI_LOADER=grubx64.efi",
+                    path:       buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} install EFIDIR=#{systemName}",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install EFIDIR=#{systemName}",
+                    path:       buildPath)
     end
 
 end

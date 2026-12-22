@@ -3,32 +3,32 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr          \
+        runConfigureCommand(arguments:  "--prefix=/usr          \
                                     --sysconfdir=/etc       \
                                     --disable-documentation \
                                     --systemdsystemunitdir=no",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        deleteDirectory("#{builtSoftwareDirectoryPath}#{rootPath}no")
+        deleteDirectory(path: "#{stagedPath}no")
 
         dracutconfData = <<-CODE
         hostonly="yes"
         install_items+=" /lib/elogind/elogind-uaccess-command /usr/lib/libgcc_s.so.1 "
         CODE
-        fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}/etc/dracut.conf",dracutconfData)
+        writeFile(path: "#{stagedPath}/etc/dracut.conf",data: dracutconfData)
     end
 
 end

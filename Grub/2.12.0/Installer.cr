@@ -3,31 +3,31 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr                                          \
+        runConfigureCommand(arguments:  "--prefix=/usr                                          \
                                     --sysconfdir=/etc                                       \
                                     --disable-efiemu                                        \
-                                    #{option("FreeType") ? "--enable-grub-mkfont" : ""}     \
-                                    #{option("Efibootmgr") ? "--with-platform=efi" : ""}    \
+                                    #{option(name: "FreeType") ? "--enable-grub-mkfont" : ""}     \
+                                    #{option(name: "Efibootmgr") ? "--with-platform=efi" : ""}    \
                                     --disable-werror",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/bash-completion/completions")
+        createDirectory(path: "#{stagedPath}usr/share/bash-completion/completions")
 
-        moveFile(   "#{builtSoftwareDirectoryPath}#{rootPath}etc/bash_completion.d/grub",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/bash-completion/completions/grub")
+        moveFile(   path: "#{stagedPath}etc/bash_completion.d/grub",
+                    newPath: "#{stagedPath}usr/share/bash-completion/completions/grub")
     end
 
 end
