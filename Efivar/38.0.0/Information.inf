@@ -10,3 +10,6 @@ WEBSITE
     https://github.com/rhboot/efivar
 DEPENDENCIES
     @Utilities-Main:Mandoc>=1.14.6
+KERNELDEPENDENCIES
+    CONFIG_EFI
+    CONFIG_EFIVAR_FS
