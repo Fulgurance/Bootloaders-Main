@@ -10,3 +10,13 @@ WEBSITE
     https://github.com/dracutdevs/dracut
 DEPENDENCIES
     @Archivers-Main:Cpio>=2.14.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --disable-documentation --systemdsystemunitdir=no
+    phases: Configure

@@ -3,11 +3,12 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr          \
-                                    --sysconfdir=/etc       \
-                                    --disable-documentation \
-                                    --systemdsystemunitdir=no",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr          \
+                                 --sysconfdir=/etc       \
+                                 --disable-documentation \
+                                 --systemdsystemunitdir=no",
+                     path: buildPath)
     end
     
     def build

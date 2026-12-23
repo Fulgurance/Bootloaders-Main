@@ -3,13 +3,14 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr                                          \
-                                    --sysconfdir=/etc                                       \
-                                    --disable-efiemu                                        \
-                                    #{option(name: "FreeType") ? "--enable-grub-mkfont" : ""}     \
-                                    #{option(name: "Efibootmgr") ? "--with-platform=efi" : ""}    \
-                                    --disable-werror",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr                                          \
+                                 --sysconfdir=/etc                                       \
+                                 --disable-efiemu                                        \
+                                 #{option(name: "FreeType") ? "--enable-grub-mkfont" : ""}     \
+                                 #{option(name: "Efibootmgr") ? "--with-platform=efi" : ""}    \
+                                 --disable-werror",
+                     path: buildPath)
     end
     
     def build

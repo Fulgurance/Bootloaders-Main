@@ -41,3 +41,13 @@ STRIPPING
     exclude:
         /usr/lib/grub/**
         /boot/grub/**
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --disable-efiemu {{--enable-grub-mkfont|}} {{--with-platform=efi|}} --disable-werror
+    phases: Configure
