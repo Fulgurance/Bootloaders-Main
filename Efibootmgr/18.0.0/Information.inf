@@ -10,7 +10,7 @@ WEBSITE
     https://github.com/rhboot/efibootmgr
 DEPENDENCIES
     @Bootloaders-Main:Efivar>=38.0.0
-    @BaseLibraries-Main:Popt>=1.19.0
+    @BaseLibraries-Main:Popt>=1.19
 KERNELDEPENDENCIES
     CONFIG_EFI
     CONFIG_EFI_STUB
