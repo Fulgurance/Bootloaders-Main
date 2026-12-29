@@ -10,20 +10,20 @@ class Target < ISM::Software
                                  #{option(name: "FreeType") ? "--enable-grub-mkfont" : ""}     \
                                  #{option(name: "Efibootmgr") ? "--with-platform=efi" : ""}    \
                                  --disable-werror",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
     
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
     
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
 
         createDirectory(path: "#{stagedPath}usr/share/bash-completion/completions")
 

@@ -12,17 +12,11 @@ DEPENDENCIES
     @Utilities-Main:Mandoc>=1.14.6
 BUILDDEPENDENCIES
     @Utilities-Main:Mandoc>=1.14.6
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_EFI
-
     CONFIG_EFIVAR_FS
