@@ -66,3 +66,5 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --sysconfdir=/etc --disable-efiemu {{--enable-grub-mkfont|}} {{--with-platform=efi|}} --disable-werror
     phases: Configure
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild
